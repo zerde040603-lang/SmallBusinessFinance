@@ -19,3 +19,4 @@ def calculate_totals(transactions):
                   if t.transaction_type == "Шығыс")
     balance = income - expense
     return income, expense, balance
+# Жаңа функциялар dev тармағында әзірленеді.
