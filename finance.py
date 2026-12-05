@@ -20,3 +20,5 @@ def calculate_totals(transactions):
     balance = income - expense
     return income, expense, balance
 # Жаңа функциялар dev тармағында әзірленеді.
+
+# Updated finance module on dev branch
