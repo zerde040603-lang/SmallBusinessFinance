@@ -28,10 +28,13 @@ def show_transactions():
 
 def show_balance():
     income, expense, balance = calculate_totals(transactions)
+
+    print("\n===== ҚАРЖЫЛЫҚ ЕСЕП =====")
     print(f"Жалпы кіріс: {income:.2f} KZT")
     print(f"Жалпы шығыс: {expense:.2f} KZT")
+    print("--------------------------")
     print(f"Қалдық баланс: {balance:.2f} KZT")
-
+    print("==========================")
 
 def search_transaction():
     keyword = input("Іздеу сөзін енгізіңіз: ").lower()
