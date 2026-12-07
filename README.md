@@ -1,4 +1,4 @@
-# Small Business Financial Accounting System
+# Small Business Financial Accounting System - Main
 Python тілінде жасалған шағын бизнеске арналған қаржылық есеп жүйесі.
 Мүмкіндіктері: кіріс пен шығысты тіркеу, операцияларды көрсету,
 балансты есептеу және сипаттама бойынша іздеу.
